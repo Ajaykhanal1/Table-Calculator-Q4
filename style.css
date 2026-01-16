@@ -1,0 +1,72 @@
+/* Center the calculator on the page */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+/* Calculator container */
+.calculator {
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #fff;
+}
+
+/* Make table full width */
+table {
+    border-collapse: collapse;
+    width: 400px;
+}
+
+/* Style table cells */
+td {
+    border: 1px solid #333;
+}
+
+/* Display area */
+#result {
+    height: 50px;
+    text-align: right;
+    font-size: 20px;
+    padding: 5px;
+    background-color: #eee;
+    font-weight: bold;
+}
+
+/* Buttons style */
+button {
+    width: 100%;
+    height: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    background-color: #ddd;
+    transition: background-color 0.2s;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #ccc;
+}
+
+/* Make operator buttons a bit different */
+button:contains('+'), 
+button:contains('-'), 
+button:contains('*'), 
+button:contains('/'), 
+button:contains('=') {
+    background-color: #f9a825;
+    color: white;
+}
+
+button:contains('+'):hover, 
+button:contains('-'):hover, 
+button:contains('*'):hover, 
+button:contains('/'):hover, 
+button:contains('='):hover {
+    background-color: #f57f17;
+}
